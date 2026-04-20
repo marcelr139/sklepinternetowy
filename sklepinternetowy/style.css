@@ -1,0 +1,471 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  line-height: 1.6;
+  background-color: #fff;
+}
+
+.container {
+  width: 95%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+header {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 10px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.naglowek-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.pole-szukania {
+  flex: 1;
+  display: flex;
+}
+
+.pole-szukania input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px 0 0 4px;
+}
+
+.pole-szukania button {
+  padding: 10px 20px;
+  background: #333;
+  color: #fff;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+}
+
+.menu-uzytkownika {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 14px;
+}
+
+.link-koszyk {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: bold;
+}
+
+.baner-specjalny {
+  width: 100%;
+  min-height: 450px;
+  background-image: url('assets/baner.png');
+  background-size: cover ;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  margin-bottom: 40px;
+}
+
+.baner-specjalny-tresc {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 60px;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.baner-specjalny h1 {
+  font-size: 3.5rem;
+  margin: 0 0 20px 0;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.grid-wyniki {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.grid-polecane {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.kafelek {
+  border: 1px solid #eee;
+  padding: 15px;
+  border-radius: 8px;
+  transition: box-shadow 0.3s;
+  text-align: center;
+}
+
+.kafelek:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.cena {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #e44d26;
+}
+
+.akcje-kafelka {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.przycisk {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #007bff;
+  color: #fff;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+}
+
+.przycisk:hover {
+  background: #0056b3;
+}
+
+.przycisk-duzy {
+  width: 100%;
+  font-size: 1.1rem;
+  padding: 15px;
+}
+
+.przycisk-usun {
+  background: #dc3545;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+th {
+  background: #f8f8f8;
+}
+
+.element-koszyka {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.podsumowanie-koszyka {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.pole-podsumowania {
+  background: #f9f9f9;
+  padding: 20px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  min-width: 300px;
+}
+
+.uklad-zamowienia {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.formularz-zamowienia section {
+  margin-bottom: 30px;
+  padding: 20px;
+  background: #fdfdfd;
+  border: 1px solid #eee;
+  border-radius: 8px;
+}
+
+.formularz-zamowienia h2 {
+  margin-top: 0;
+  border-bottom: 2px solid #333;
+  padding-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.formularz-zamowienia input,
+.formularz-zamowienia select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.formularz-zamowienia input:focus,
+.formularz-zamowienia select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.2);
+  outline: none;
+}
+
+.pozycja-podsumowania {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.suma-podsumowania {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  text-align: right;
+}
+
+.uklad-strony {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.polowa-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.filtry fieldset {
+  border: 1px solid #eee;
+  margin-bottom: 15px;
+  padding: 10px;
+}
+
+.naglowek-wynikow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.uklad-centrum {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.pole-akceptacji {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: normal;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.pole-akceptacji input {
+  width: auto;
+  margin: 0;
+}
+
+.tekst-centrum {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.widok-produktu {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.produkt-foto img {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}
+
+.produkt-cena-duza {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.produkt-opis {
+  margin-bottom: 30px;
+}
+
+.sekcja-zakupu {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.zakup-opcje {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.zakup-opcje input {
+  width: 80px;
+  margin-bottom: 0;
+}
+
+.produkt-meta {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 20px;
+  line-height: 1.8;
+}
+
+.nawigacja-slidera {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.kropka {
+  width: 12px;
+  height: 12px;
+  background-color: #ddd;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.kropka.aktywna {
+  background-color: #333;
+}
+
+.panel-admin {
+  background: #f0f2f5;
+}
+
+.naglowek-admin {
+  background: #1c1e21;
+  color: #fff;
+  padding: 15px 0;
+}
+
+.naglowek-admin a {
+  color: #fff;
+  margin: 0 10px;
+}
+
+.tabela-admin {
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.formularz-admin {
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  max-width: 800px;
+}
+
+.formularz-admin label {
+  display: block;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.formularz-admin textarea,
+.formularz-admin input,
+.formularz-admin select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.szczegoly-zamowienia-blok {
+  border: 1px solid #eee;
+  padding: 25px;
+  margin-top: 30px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.szczegoly-zamowienia-blok h3 {
+  margin-top: 0;
+  color: #1c1e21;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 15px;
+}
+
+.szczegoly-linia {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px dotted #eee;
+}
+
+footer {
+  background: #333;
+  color: #fff;
+  padding: 40px 0;
+  margin-top: 50px;
+}
+
+footer a {
+  color: #ccc;
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zarządzanie sprzedażą</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="panel-admin">
+    <header class="naglowek-admin">
+        <div class="container naglowek-flex">
+            <span><strong>Panel Administratora</strong></span>
+            <nav>
+                <a href="admin-lista.html">Towary</a> | 
+                <a href="admin-sprzedaz.html">Sprzedaż</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>Zamówienia</h1>
+        <table class="tabela-admin">
+            <thead>
+                <tr>
+                    <th>Nr</th>
+                    <th>Klient</th>
+                    <th>Data</th>
+                    <th>Kwota</th>
+                    <th>Status</th>
+                    <th>Akcja</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>#001</td>
+                    <td>Jan Kowalski</td>
+                    <td>10.04.2026</td>
+                    <td>399,99 zł</td>
+                    <td>
+                        <select>
+                            <option selected>W realizacji</option>
+                            <option>Wysłane</option>
+                            <option>Anulowane</option>
+                        </select>
+                    </td>
+                    <td><button type="button" class="przycisk">Szczegóły</button></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="szczegoly-zamowienia-blok">
+            <h3>Szczegóły zamówienia #001</h3>
+            <div class="szczegoly-linia">
+                <strong>Produkty:</strong>
+                <span>G-SHOCK DW-5600MNC-1 (399,99 zł)</span>
+            </div>
+            <div class="szczegoly-linia">
+                <strong>Metoda płatności:</strong>
+                <span>Karta płatnicza</span>
+            </div>
+            <div class="szczegoly-linia">
+                <strong>Adres dostawy:</strong>
+                <span>ul. Kwiatowa 5, 00-001 Warszawa</span>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

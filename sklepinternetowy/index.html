@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rega eterno</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container naglowek-flex">
+            <a href="index.html">
+                <img src="assets/logo.png" alt="Logo sklepu" width="150" height="50">
+            </a>
+            <form class="pole-szukania" action="szukaj.html" method="get">
+                <input type="text" name="q" placeholder="Szukaj produktu">
+                <button type="submit">Szukaj</button>
+            </form>
+            <nav class="menu-uzytkownika">
+                <a href="logowanie.html">Logowanie</a>
+                <a href="rejestracja.html">Rejestracja</a>
+                <a href="koszyk.html" class="link-koszyk">
+                    <img src="assets/koszyk.png" alt="Ikona koszyka" width="24" height="24">
+                    <span>(0)</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="baner-specjalny">
+            <div class="baner-specjalny-tresc">
+                <h1>Nowości</h1>
+                <a href="szukaj.html" class="przycisk">Sprawdź teraz</a>
+            </div>
+        </section>
+
+        <section class="container">
+            <h2>Kategorie produktów</h2>
+            <div class="grid">
+                <div class="kafelek">
+                    <h3>Męskie</h3>
+                    <a href="szukaj.html" class="przycisk">Wybierz</a>
+                </div>
+                <div class="kafelek">
+                    <h3>Damskie</h3>
+                    <a href="szukaj.html" class="przycisk">Wybierz</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="container" style="margin-top: 50px;">
+            <h2>Polecane produkty</h2>
+            <div class="grid-polecane">
+                <article class="kafelek">
+                    <img src="assets/prod1.png" alt="Produkt 1" width="250" height="250">
+                    <h3>G-SHOCK DW-5600MNC-1</h3>
+                    <p class="cena">399,99 zł</p>
+                    <a href="produkt.html" class="przycisk">Szczegóły</a>
+                </article>
+            </div>
+            <div class="nawigacja-slidera">
+                <span class="kropka aktywna"></span>
+                <span class="kropka"></span>
+                <span class="kropka"></span>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container grid">
+            <div>
+                <h4>Kontakt</h4>
+                <p>Email: kontakt@regaeterno.pl</p>
+                <p>Tel: 123 456 789</p>
+            </div>
+            <div>
+                <h4>Informacje</h4>
+                <a href="#">Regulamin</a><br>
+                <a href="#">Polityka prywatności</a>
+            </div>
+            <div>
+                <h4>Social Media</h4>
+                <a href="#">Facebook</a> | <a href="#">Instagram</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

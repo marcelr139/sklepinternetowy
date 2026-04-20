@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edytuj produkt</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="panel-admin">
+    <header class="naglowek-admin">
+        <div class="container naglowek-flex">
+            <span><strong>Panel Administratora</strong></span>
+            <nav><a href="admin-lista.html">Powrót do listy</a></nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>Edycja produktu #001</h1>
+        <form action="#" method="post" enctype="multipart/form-data" class="formularz-admin">
+            <label>Nazwa produktu:
+                <input type="text" name="name" value="G-SHOCK DW-5600MNC-1" required>
+            </label>
+            
+            <label>Opis:
+                <textarea name="desc" rows="5" required>Materiałowy pasek to coś więcej niż tylko styl, zapewnia on wyjątkowy komfort noszenia dzięki poliestrowi, który rozciąga się nawet 2,7 razy. FIDLOCK® łączy magnesy i mechaniczne zapięcie, tworząc klamrę, którą można zapiąć i zwolnić płynnie jedną ręką. Od butów sportowych po torby rowerowe i kaski, ten zaawansowany system ułatwia życie niezależnie od tego, co robisz.</textarea>
+            </label>
+            
+            <div class="polowa-grid">
+                <label>Cena (zł):
+                    <input type="number" name="price" step="0.01" value="399,99" required>
+                </label>
+                <label>Ilość na stanie:
+                    <input type="number" name="qty" value="1" required>
+                </label>
+            </div>
+
+            <label>Kategoria:
+                <select name="category">
+                    <option selected>Męskie</option>
+                    <option>Damskie</option>
+                </select>
+            </label>
+
+            <label>Aktualne zdjęcie:
+                <div style="margin-bottom: 10px;">
+                    <img src="assets/prod1.png" alt="Aktualne zdjęcie produktu" width="100" height="100">
+                </div>
+                <input type="file" name="image" accept="image/*">
+            </label>
+
+            <div class="naglowek-flex">
+                <button type="submit" class="przycisk">Zapisz zmiany</button>
+                <button type="button" class="przycisk-usun">Usuń produkt</button>
+            </div>
+        </form>
+    </main>
+</body>
+</html>

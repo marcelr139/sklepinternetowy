@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizacja zamówienia</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container naglowek-flex">
+            <a href="index.html">
+                <img src="assets/logo.png" alt="Logo firmy" width="150" height="50">
+            </a>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>Finalizacja zamówienia</h1>
+        <div class="uklad-zamowienia">
+            <form action="#" method="post" class="formularz-zamowienia">
+                <section>
+                    <h2>Dane klienta</h2>
+                    <input type="text" placeholder="Imię i nazwisko" required>
+                    <input type="email" placeholder="E-mail" required>
+                    <input type="tel" placeholder="Telefon" required>
+                    <input type="text" placeholder="Adres (ulica, nr domu)" required>
+                    <div class="polowa-grid">
+                        <input type="text" placeholder="Kod pocztowy" required>
+                        <input type="text" placeholder="Miasto" required>
+                    </div>
+                </section>
+
+                <section>
+                    <h2>Metoda dostawy</h2>
+                    <select required>
+                        <option value="">Wybierz dostawę...</option>
+                        <option>Kurier - 15,00 zł</option>
+                        <option>Paczkomat - 12,00 zł</option>
+                        <option>Odbiór osobisty - 0,00 zł</option>
+                    </select>
+                </section>
+
+                <section>
+                    <h2>Metoda płatności</h2>
+                    <select required>
+                        <option value="">Wybierz płatność...</option>
+                        <option>Przelew bankowy</option>
+                        <option>Karta płatnicza</option>
+                        <option>Przy odbiorze</option>
+                    </select>
+                </section>
+
+                <button type="submit" class="przycisk przycisk-duzy">Złóż zamówienie</button>
+            </form>
+
+            <aside class="pole-podsumowania">
+                <h2>Podsumowanie</h2>
+                <div>
+                    <span>G-SHOCK DW-5600MNC-1 x 1</span>
+                    <span>399,99 zł</span>
+                </div>
+                <div style="margin-top: 20px;">
+                    <strong>Razem z dostawą: 414,99 zł</strong>
+                </div>
+            </aside>
+        </div>
+
+
+    </main>
+    <footer>
+        <div class="container grid">
+            <div>
+                <h4>Kontakt</h4>
+                <p>Email: kontakt@regaeterno.pl</p>
+                <p>Tel: 123 456 789</p>
+            </div>
+            <div>
+                <h4>Informacje</h4>
+                <a href="#">Regulamin</a><br>
+                <a href="#">Polityka prywatności</a>
+            </div>
+            <div>
+                <h4>Social Media</h4>
+                <a href="#">Facebook</a> | <a href="#">Instagram</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

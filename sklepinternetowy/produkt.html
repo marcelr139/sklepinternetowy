@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produkt</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container naglowek-flex">
+            <a href="index.html">
+                <img src="assets/logo.png" alt="Logo sklepu" width="150" height="50">
+            </a>
+            <form class="pole-szukania" action="szukaj.html" method="get">
+                <input type="text" name="q" placeholder="Szukaj produktu">
+                <button type="submit" class="przycisk">Szukaj</button>
+            </form>
+            <nav class="menu-uzytkownika">
+                <a href="koszyk.html" class="link-koszyk">
+                    <img src="assets/koszyk.png" alt="Ikona koszyka" width="24" height="24">
+                    <span>(0)</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="widok-produktu">
+            
+            <section class="produkt-foto">
+                <img src="assets/prod1.png" alt="Produkt 1">
+            </section>
+
+            <section class="produkt-info">
+                <h1>G-SHOCK DW-5600MNC-1</h1>
+                <p class="cena produkt-cena-duza">399,99 zł</p>
+                
+                <article class="produkt-opis">
+                    <h3>Opis produktu</h3>
+                    <p>Materiałowy pasek to coś więcej niż tylko styl, zapewnia on wyjątkowy komfort noszenia dzięki poliestrowi, 
+                        który rozciąga się nawet 2,7 razy. FIDLOCK® łączy magnesy i mechaniczne zapięcie, tworząc klamrę, 
+                        którą można zapiąć i zwolnić płynnie jedną ręką. Od butów sportowych po torby rowerowe i kaski,
+                         ten zaawansowany system ułatwia życie niezależnie od tego, co robisz.</p>
+                </article>
+
+                <div class="sekcja-zakupu">
+                    <form>
+                        <label><strong>Ilość:</strong></label>
+                        <div class="zakup-opcje">
+                            <input type="number" value="1" min="1">
+                            <button type="button" class="przycisk" style="flex: 1;">Dodaj do koszyka</button>
+                        </div>
+                    </form>
+                    <div class="produkt-meta">
+                        <strong>Kategoria:</strong> Męskie<br>
+                        <strong>Dostępność:</strong> W magazynie
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="container grid">
+            <div>
+                <h4>Kontakt</h4>
+                <p>Email: kontakt@regaeterno.pl</p>
+                <p>Tel: 123 456 789</p>
+            </div>
+            <div>
+                <h4>Informacje</h4>
+                <a href="#">Regulamin</a><br>
+                <a href="#">Polityka prywatności</a>
+            </div>
+            <div>
+                <h4>Social Media</h4>
+                <a href="#">Facebook</a> | <a href="#">Instagram</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

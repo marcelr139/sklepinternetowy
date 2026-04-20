@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twój Koszyk</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container naglowek-flex">
+            <a href="index.html">
+                <img src="assets/logo.png" alt="Logo sklepu" width="150" height="50">
+            </a>
+            <div class="menu-uzytkownika">
+                <a href="index.html">Kontynuuj zakupy</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>Twój Koszyk</h1>
+        <div class="uklad-zamowienia">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Produkt</th>
+                        <th>Cena</th>
+                        <th>Ilość</th>
+                        <th>Akcja</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="element-koszyka">
+                                <img src="assets/prod1.png" alt="Miniatura produktu" width="60" height="60">
+                                <span>G-SHOCK DW-5600MNC-1</span>
+                            </div>
+                        </td>
+                        <td>399,99 zł</td>
+                        <td><input type="number" value="1" min="1" style="width: 50px;"></td>
+                        <td><button class="przycisk-usun">Usuń</button></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="podsumowanie-koszyka">
+                <div class="pole-podsumowania">
+                    <p>Suma produktów: 399,99 zł</p>
+                    <p>Koszt dostawy: 15,00 zł</p>
+                    <hr>
+                    <h3>Kwota do zapłaty: 414,99 zł</h3>
+                    <a href="zamowienia.html" class="przycisk">Przejdź do zamówienia</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container grid">
+            <div>
+                <h4>Kontakt</h4>
+                <p>Email: kontakt@regaeterno.pl</p>
+                <p>Tel: 123 456 789</p>
+            </div>
+            <div>
+                <h4>Informacje</h4>
+                <a href="#">Regulamin</a><br>
+                <a href="#">Polityka prywatności</a>
+            </div>
+            <div>
+                <h4>Social Media</h4>
+                <a href="#">Facebook</a> | <a href="#">Instagram</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

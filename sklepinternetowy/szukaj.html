@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wyszukiwarka produktów</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container naglowek-flex">
+            <a href="index.html">
+                <img src="assets/logo.png" alt="Logo sklepu" width="150" height="50">
+            </a>
+            <form class="pole-szukania" action="szukaj.html" method="get">
+                <input type="text" name="q" placeholder="Szukaj produktu">
+                <button type="submit">Szukaj</button>
+            </form>
+            <nav class="menu-uzytkownika">
+                <a href="logowanie.html">Logowanie</a>
+                <a href="rejestracja.html">Rejestracja</a>
+                <a href="koszyk.html" class="link-koszyk">
+                    <img src="assets/koszyk.png" alt="Ikona koszyka" width="24" height="24">
+                    <span>(0)</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container uklad-strony">
+        <aside class="filtry">
+            <h2>Filtry</h2>
+            <form>
+                <fieldset>
+                    <legend>Cena</legend>
+                    <div class="polowa-grid">
+                        <input type="number" placeholder="od">
+                        <br>
+                        <input type="number" placeholder="do">
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Kategoria</legend>
+                    <select name="kat">
+                        <option>Wszystkie</option>
+                        <option>Męskie</option>
+                        <option>Damskie</option>
+                    </select>
+                </fieldset>
+                <fieldset>
+                    <legend>Dostępność</legend>
+                    <label class="pole-akceptacji">
+                        <input type="checkbox"> Tylko dostępne
+                    </label>
+                </fieldset>
+                <button type="button" class="przycisk przycisk-duzy">Filtruj</button>
+            </form>
+        </aside>
+
+        <section>
+            <div class="naglowek-wynikow">
+                <h1>Wyniki wyszukiwania</h1>
+                <select name="sort">
+                    <option>Najpopularniejsze</option>
+                    <option>Cena: od najniższej</option>
+                    <option>Cena: od najwyższej</option>
+                </select>
+            </div>
+
+            <div class="grid-wyniki">
+                <article class="kafelek">
+                    <img src="assets/prod1.png" alt="Produkt" width="200" height="200">
+                    <h3>G-SHOCK DW-5600MNC-1</h3>
+                    <p class="cena">399,99 zł</p>
+                    <div class="akcje-kafelka">
+                        <button class="przycisk">Dodaj do koszyka</button>
+                        <a href="produkt.html" class="przycisk">Szczegóły</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container grid">
+            <div>
+                <h4>Kontakt</h4>
+                <p>Email: kontakt@regaeterno.pl</p>
+                <p>Tel: 123 456 789</p>
+            </div>
+            <div>
+                <h4>Informacje</h4>
+                <a href="#">Regulamin</a><br>
+                <a href="#">Polityka prywatności</a>
+            </div>
+            <div>
+                <h4>Social Media</h4>
+                <a href="#">Facebook</a> | <a href="#">Instagram</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

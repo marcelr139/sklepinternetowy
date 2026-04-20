@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Admina - Lista Towarów</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="panel-admin">
+    <header class="naglowek-admin">
+        <div class="container naglowek-flex">
+            <span><strong>Panel Administratora</strong></span>
+            <nav>
+                <a href="admin-lista.html">Towary</a> | 
+                <a href="admin-sprzedaz.html">Sprzedaż</a> | 
+                <a href="index.html">Wyjdź</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="akcje-admin">
+            <h1>Zarządzanie towarami</h1>
+            <a href="admin-dodaj.html" class="przycisk">+ Dodaj produkt</a>
+        </div>
+
+        <div>
+            <input type="text" placeholder="Szukaj produktu po nazwie lub ID...">
+        </div>
+
+        <table class="tabela-admin">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nazwa</th>
+                    <th>Cena</th>
+                    <th>Akcje</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>#001</td>
+                    <td>G-SHOCK DW-5600MNC-1</td>
+                    <td>399,99 zł</td>
+                    <td>
+                        <a href="admin-edycja.html">Edytuj</a> | 
+                        <a href="#" class="tekst-usun">Usuń</a>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+</body>
+</html>
